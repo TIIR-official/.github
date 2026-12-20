@@ -82,9 +82,9 @@ These rules apply in every TIIR repository, to every person and every Claude cha
 ## 6. Who may do what
 
 - **Owner:** Anas. He adds and removes members, changes settings, and is the only one who makes a repository public.
-- **Members** get write access to the repositories they work on. **Outside people** get read access, given per repository.
+- **Members** can push to every TIIR repository, including new ones, because the organisation's base permission is Write. **Outside people** get read access, given per repository.
 - Members never create public repositories and never delete repositories. Two-factor sign-in is required.
-- GitHub's free plan cannot lock `main` in private repositories or allow private-only repository creation, so these rules do that job. When the first teammate joins, TIIR moves to GitHub Team (US$4 per person per month) and `main` gets locked.
+- TIIR uses GitHub's free plan. It cannot lock `main` in private repositories or stop members from creating public repositories, so these rules do that job.
 
 ## 7. Claude chats
 
